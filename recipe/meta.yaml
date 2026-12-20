@@ -1,4 +1,4 @@
-{% set version = "0.22.0" %}
+{% set version = "0.23.0" %}
 {% set posix = "m2-" if win else "" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://r-lidar.r-universe.dev/src/contrib/lasR_{{ version }}.tar.gz
-  sha256: 33336a43d8acaf442d9bd8bdcf4758363c49d965262f647647953259affb0295
+  sha256: 27cb25bef12f3e69a9fdcf5bf8d3e4be8223f6f024cc4951cc51a2ee29255880
 
 build:
   skip: true  # [win]
